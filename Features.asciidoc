@@ -1,5 +1,3 @@
-= Features
-
 . Конфигурирование билдера: `builder.config { ... }`.
 . Добавление стилей в книгу: `style('style name') { cellStyle -> ... }`.
 . Создание листа: `sheet(name: 'Лист 1', widthColumns: ['default', 25, ...]) { ... }`.
