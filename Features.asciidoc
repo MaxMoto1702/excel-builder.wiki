@@ -1,6 +1,0 @@
-. Конфигурирование билдера: `builder.config { ... }`.
-. Добавление стилей в книгу: `style('style name') { cellStyle -> ... }`.
-. Создание листа: `sheet(name: 'Лист 1', widthColumns: ['default', 25, ...]) { ... }`.
-. Создание строки: `row(style: 'style name', height: 10)`.
-. Создание ячейки: `cell(rowspan: 1, colspan: 1, style: 'style name') { ... }`.
-. Создание книги: `builder.build { ... }`.
