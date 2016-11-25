@@ -1,5 +1,3 @@
-# Excel Builder
-
 ## Introduction
 
 Excel Builder позволяет просто и быстро строить Excel таблицы. 
