@@ -72,7 +72,7 @@ builder.build {
 }
 ```
 
-![Demo types](images/example-1.png)
+![Demo types](https://raw.githubusercontent.com/wiki/MaxMoto1702/excel-builder/images/example-1.png)
 
 [Top](#excel-builder)
 
@@ -107,7 +107,7 @@ builder.build {
 }
 ```
 
-![Demo types](example-2.png)
+![Demo types](https://raw.githubusercontent.com/wiki/MaxMoto1702/excel-builder/images/example-2.png)
 
 [Top](#excel-builder)
 
@@ -133,7 +133,7 @@ builder.build {
 }
 ```
 
-![Demo types](example-3.png)
+![Demo types](https://raw.githubusercontent.com/wiki/MaxMoto1702/excel-builder/images/example-3.png)
 
 [Top](#excel-builder)
 
@@ -160,7 +160,7 @@ builder.build {
 }
 ```
 
-![Demo types](example-4.png)
+![Demo types](https://raw.githubusercontent.com/wiki/MaxMoto1702/excel-builder/images/example-4.png)
 
 [Top](#excel-builder)
 
@@ -210,6 +210,6 @@ builder.build {
 }
 ```
 
-![Demo Demo dynamic data](example-5.png)
+![Demo Demo dynamic data](https://raw.githubusercontent.com/wiki/MaxMoto1702/excel-builder/images/example-5.png)
 
 [Top](#excel-builder)
