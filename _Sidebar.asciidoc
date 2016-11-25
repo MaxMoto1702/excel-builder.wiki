@@ -7,4 +7,3 @@
 ** https://github.com/MaxMoto1702/excel-builder/wiki/Excel-Builder#demo-spans[Demo spans]
 ** https://github.com/MaxMoto1702/excel-builder/wiki/Excel-Builder#demo-config-height-and-width[Demo config height and width]
 ** https://github.com/MaxMoto1702/excel-builder/wiki/Excel-Builder#demo-dynamic-data[Demo dynamic data]
-https://github.com/MaxMoto1702/excel-builder/wiki/Excel-Builder#install
