@@ -72,7 +72,7 @@ builder.build {
 }
 ```
 
-![Demo types](example-1.png)
+![Demo types](images/example-1.png)
 
 [Top](#excel-builder)
 
